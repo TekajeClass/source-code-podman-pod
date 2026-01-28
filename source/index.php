@@ -1,7 +1,7 @@
 <?php
 $host = "127.0.0.1";
 $db   = "web";
-$user = "bagas";
+$user = "opensource";
 $pass = "123";
 
 $conn = new mysqli($host, $user, $pass, $db);
@@ -38,7 +38,7 @@ $result = $conn->query("SELECT * FROM users");
 <?php while ($row = $result->fetch_assoc()) { ?>
 <tr>
     <td><?= $row['id']; ?></td>
-    <td><?= $row['user']; ?></td>
+    <td><?= $row['username']; ?></td>
     <td><?= $row['email']; ?></td>
 </tr>
 <?php } ?>
